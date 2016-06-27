@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Makestagram is a social photo sharing app based on Instagram. Users can upload photos (new or already taken) and share them with their followers. These follow relationships and the ability to like posts makes a huge part of the experience.
 
 #### Audience
-[who is this app targeting?]
+Makestagram is targeted at a younger audience of photo enthusiasts already familiar with social networking, who will use the app to keep their followers up-to-date on what they are doing throughout the day. (possible corporate use)
 
 #### Experience
-[how will your users interact with this app?]
+As the average user, I want to be able to quickly take a photo of me/my current location/activity for my friends to see them, without the clutter of a Facebook or the hassle o sending the pic to every one of my contacts.
 
 [Back to top ^](#)
 
@@ -35,49 +35,45 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* Launch screen
+* Login screen
+* Timeline
+* Friends search and Follower Status
+* Camera(-Roll)
 
 #### External services
-* [list which APIs or external services will your app use?]
+1. Services
+  * Parse Server
+2. Frameworks/Pods
+  * Parse
+  * ParseUI
+  * ParseUIFBKit
+  * ConvenienceKit
+  * Bond
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Timeline View
+  * Photo View
+  * FriendsearchView
+  * Login View
 * View Controllers
-  * [list all view controllers you will need]
+  * TabBarViewController
+  * TimelineViewController
+  * PhotoViewController
+  * FriendSearchViewController
 * Other Classes
-  * [list any other classes you will need]
+  * PhotoTakingHelper
+  * ParseHelper
+  * ErrorHandling
+  * PostTableViewCell
+  * FriendSearchTableViewCell
+  * Post
 
 #### Data models
-* [list all Parse data models your app will need]
-
-[Back to top ^](#)
-
----
-
-### MVP Milestones
-[The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
-
-#### Week 1
-_planing your app_
-* [goals for the week]
-
-#### Week 2
-_finishing a usable build_
-* [goals for the week, should be finishing a usable app]
-
-#### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* User
+* Follow
+* Like
+* Post
 
 [Back to top ^](#)
